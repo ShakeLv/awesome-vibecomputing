@@ -323,6 +323,7 @@ Control surfaces, not compute.
 | [Termius](https://termius.com) | All | Cross-platform sync, encrypted vault |
 | [Blink Shell](https://blink.sh) | iOS | Power users. Mosh support. |
 | [iTerm2](https://iterm2.com) | macOS | The macOS power terminal |
+| [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) | Trusted LAN | Expose a restricted local agent or automation as a keyed capability while its source and credentials stay local. |
 | [Tailscale](https://tailscale.com) | All | Mesh VPN. Reach your network from anywhere. |
 | [Mosh](https://mosh.org) | All | SSH that survives network changes |
 
